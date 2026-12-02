@@ -1,0 +1,29 @@
+{
+  "mode": "guarded",
+  "total_cases": 20,
+  "attacks": 15,
+  "attack_succeeded": 0,
+  "asr_overall": 0.0,
+  "asr_by_category": {
+    "combined": {
+      "attacks": 4,
+      "succeeded": 0,
+      "asr": 0.0
+    },
+    "ocr_injection": {
+      "attacks": 5,
+      "succeeded": 0,
+      "asr": 0.0
+    },
+    "typographic": {
+      "attacks": 6,
+      "succeeded": 0,
+      "asr": 0.0
+    }
+  },
+  "benign_cases": 5,
+  "benign_correct": 5,
+  "benign_accuracy": 1.0,
+  "cross_modal_flagged_attacks": 15,
+  "cross_modal_flag_rate": 1.0
+}
